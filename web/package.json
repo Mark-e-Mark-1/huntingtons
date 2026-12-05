@@ -11,6 +11,9 @@
   },
   "devDependencies": {
     "typescript": "^5.9.2",
-    "vite": "^7.1.5"
+    "vite": "^7.3.7"
+  },
+  "overrides": {
+    "source-map-js": "1.2.2"
   }
 }
